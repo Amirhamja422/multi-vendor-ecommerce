@@ -5,7 +5,7 @@ function Sidebar({ onSelect }) {
     <aside
       style={{
         width: "250px",
-        background: "#1e293b", // Darker solid background
+        background: "#1e293b",
         height: "100vh",
         padding: "20px",
         boxShadow: "2px 0 12px rgba(0,0,0,0.2)",
@@ -14,6 +14,17 @@ function Sidebar({ onSelect }) {
       }}
     >
       <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
+        
+        {/* ALL PRODUCTS */}
+        <li
+          style={styles.item}
+          onClick={() => onSelect("all")}
+          onMouseEnter={(e) => (e.target.style.background = "#0ea5e9")}
+          onMouseLeave={(e) => (e.target.style.background = "#1e293b")}
+        >
+          All Products
+        </li>
+
         <li
           style={styles.item}
           onClick={() => onSelect("grocery")}
@@ -22,6 +33,7 @@ function Sidebar({ onSelect }) {
         >
           Grocery
         </li>
+
         <li
           style={styles.item}
           onClick={() => onSelect("pharmacy")}
@@ -30,6 +42,27 @@ function Sidebar({ onSelect }) {
         >
           Pharmacy
         </li>
+
+        <li
+          style={styles.item}
+          onClick={() => onSelect("electronics")}
+          onMouseEnter={(e) => (e.target.style.background = "#0ea5e9")}
+          onMouseLeave={(e) => (e.target.style.background = "#1e293b")}
+        >
+          Electronics
+        </li>
+
+        
+        <li
+          style={styles.item}
+          onClick={() => onSelect("salesreport")}
+          onMouseEnter={(e) => (e.target.style.background = "#0ea5e9")}
+          onMouseLeave={(e) => (e.target.style.background = "#1e293b")}
+        >
+          Sales Report
+        </li>
+
+
       </ul>
     </aside>
   );
